@@ -1,124 +1,124 @@
 {
   "schema_version": 1,
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-11-30T00:03:07+08:00",
-  "data_hash": "d8bdcf4886ee21ef30df39e9189aa3753775390466ebc33e6d1b939c7347fdd6",
+  "generated_at": "2026-11-30T10:01:49+08:00",
+  "data_hash": "e1447f05657f73daa54497733e7351d62bad2b2cac4e6cae5bd8b340dff33d50",
   "files": {
     "abilities.json": {
       "bytes": 143122,
       "sha256": "3345d2cb6315863e164ce4f526c1d9f4dda43d130abb59480b39374466f9afcd"
     },
     "cn/jingji_-127.json": {
-      "bytes": 501428,
-      "sha256": "b88d3714892b51e1f77be8e771c12d795ac14e3046abb6e9ddd4c63092b194a8"
+      "bytes": 502845,
+      "sha256": "ac16859a49f31fdd04bc6aa619c3c285a033354c81c6001c01d29cf78f604dfc"
     },
     "cn/jingji_Bronze.json": {
-      "bytes": 501285,
-      "sha256": "71560175688731fe21d8a2f6673a57ddfd53f3e50823bb4490f589c853d7cc99"
+      "bytes": 502692,
+      "sha256": "68f48dae14f14e5797db0c1d5f7e60f1d6cfd63fdc2d055ade8b0307f0a0f654"
     },
     "cn/jingji_Champion.json": {
-      "bytes": 44925,
-      "sha256": "89b755cbd599357cabea900eeba4a49ce6b0950b093379a22267d0f687638f11"
+      "bytes": 46330,
+      "sha256": "63b32acf139da738d4a4994ae4a6b6df04a8104fcb0e86ec3821465acc7d5091"
     },
     "cn/jingji_Diamond.json": {
-      "bytes": 500959,
-      "sha256": "20aa99a198899e2587fe5962a0725d7cb6df6c078d5ddc8688c9dc8fce61d2eb"
+      "bytes": 502378,
+      "sha256": "7b70317963a7a9818506391c022b56a551e8e317b0d94247521f9a274286e141"
     },
     "cn/jingji_Emerald.json": {
-      "bytes": 35843,
-      "sha256": "4762c2b94d4ee2c288058375b819cebad8b6b63fa4e8f7034c005268460560ce"
+      "bytes": 37250,
+      "sha256": "cdc259f6038676d0b2c1c4d370a440d7d5af305fc8526e039541db8c12427722"
     },
     "cn/jingji_Gold.json": {
-      "bytes": 500955,
-      "sha256": "4081708257bd80d453168e19296fd2123d68c47f0681d8e6fc0ffc782d5ff6dc"
+      "bytes": 502365,
+      "sha256": "259cc84c2f999228c0af4380c08bbc23379b7dde3d4661356ab02e104dadbc5c"
     },
     "cn/jingji_Grandmaster.json": {
-      "bytes": 340041,
-      "sha256": "9c7d09925e3814632f600fdbf30760940c4b501a426e97e10ae85d3395240868"
+      "bytes": 341459,
+      "sha256": "9bba807a293cf4a561dc167d72b04232444ccd6976d7fe0f8add20b8c7ca4085"
     },
     "cn/jingji_Master.json": {
-      "bytes": 499506,
-      "sha256": "b13e9d6d45d7eee57bc6293d9c95716c9f15423574d4aa2b59d6555db8b1a77e"
+      "bytes": 500925,
+      "sha256": "b4523da507616d5d35bf74ce0f230dc5cb3015e9f636b4ef1c9964c75e075bb4"
     },
     "cn/jingji_Platinum.json": {
-      "bytes": 501346,
-      "sha256": "3d258821de6ea080b51a43dfae3a87c173f511309b536936ecc4c58aae27e98c"
+      "bytes": 502761,
+      "sha256": "fd02c29c415486fb378731dd1a5335103cf6c2d78d7215f2d274f4715ec1c27f"
     },
     "cn/jingji_Silver.json": {
-      "bytes": 501572,
-      "sha256": "0b410eb8fc9e2e8cc7c0948cee65336834f5600deb644b64fb512ca9ba60cb71"
+      "bytes": 502983,
+      "sha256": "599f95811e552b6104ddf59fb845ca19a2ddcc0e8cd88d5f42382773e094a824"
     },
     "cn/juedou_-127.json": {
-      "bytes": 311027,
-      "sha256": "f377feeb771eede0b15b007932df70f776646bd952227c2c1d16eed2460fdf59"
+      "bytes": 311868,
+      "sha256": "7907257bc0df34aed1f9f7a70157e2234197de3588f7c84daee83a83ccf95ff2"
     },
     "cn/juedou_AllStar.json": {
-      "bytes": 45696,
-      "sha256": "512fa7e1c06b1d017f7fb6c78b29fdaf8298c91d44c55a1bb91aaeef94761552"
+      "bytes": 46543,
+      "sha256": "95e04b8e1d130dcc4a9775901680af2312b0e68a516c26175c860b29c8d70bfb"
     },
     "cn/juedou_Contender.json": {
-      "bytes": 45624,
-      "sha256": "79aedaec597dd01986b54e00e274c1a1c3ee281f3b95a8ae2e32867496acd186"
+      "bytes": 46466,
+      "sha256": "0118824fa7a90ad628d35da4cbe5943d9fb26207866750da201d66554a4f54a4"
     },
     "cn/juedou_Elite.json": {
-      "bytes": 45753,
-      "sha256": "4d0b69555e39ae58e697b4adbb4a7d5438bc5609430b87ebf9bb14b3becc035c"
+      "bytes": 46598,
+      "sha256": "ff71b1a3d44c842ed85ab7e7411311a69fb3282c26d451242dad8cf375b3660a"
     },
     "cn/juedou_Legend.json": {
-      "bytes": 45554,
-      "sha256": "30696c36bc4570a3c33ac2eee0258a26fdd90b6bc4a8945fc10755c12697e0c7"
+      "bytes": 46398,
+      "sha256": "f7053134b1db56d665d8779da95f16d89a29b964d656ad5ad69574f5f7b8511a"
     },
     "cn/juedou_Novice.json": {
-      "bytes": 45610,
-      "sha256": "8d69e21042abd4bfe430faae1d44bd8f50f4222357bd7c47a8bfa5952b434e4b"
+      "bytes": 46457,
+      "sha256": "25bf035a2441c114f4790e35c71ece6679e96ad57f2ed031c959e6bdb3512382"
     },
     "cn/juedou_Pro.json": {
-      "bytes": 45711,
-      "sha256": "ceb327bc106438d3d6e69aa1c57aad1d3a22d368b42ebeb1a89e91d0e1a74f16"
+      "bytes": 46555,
+      "sha256": "29041d9842dfe0f804e06c968aa8e963c938d032a06731f3d17117c8966c1e75"
     },
     "cn/juedou_Rookie.json": {
-      "bytes": 45743,
-      "sha256": "f475f17cd401789292d41f848d494b0d5af8704d001c0d5be8b0d9bfdfffc4a3"
+      "bytes": 46583,
+      "sha256": "435e7479a238f06912ec20f95191f40dae086c9a1c229e372436b9f52f5c094c"
     },
     "cn/kuaisu_-127.json": {
-      "bytes": 482246,
-      "sha256": "c2adc004aa901b0e136610dd668861a798bfd7e1a9a9bf5a5c9e02fb172af1c7"
+      "bytes": 483608,
+      "sha256": "25e7af683c0fa8443b18eb788c51c66211ffa26eceab9f70ed1289b50c735ed3"
     },
     "cn/kuaisu_Bronze.json": {
-      "bytes": 482283,
-      "sha256": "0b9ba7d68962c4e62e9eccc0fbd16bc2f7666f33bc26257a983456ae2cce4282"
+      "bytes": 483636,
+      "sha256": "3bab87b6eefb8a779d39f9f384c5f91ab1ab82cb3f54901a317c3e2cb60eab23"
     },
     "cn/kuaisu_Champion.json": {
-      "bytes": 475198,
-      "sha256": "f7dec462476f6e72ee47c07d234312f0a7cbce5e5a72b931c23730ef21d92b18"
+      "bytes": 476562,
+      "sha256": "ec337ea800684d8b26a36c8736ede5e5d5522115b3b78c2b3d8ad1d26867d4a2"
     },
     "cn/kuaisu_Diamond.json": {
-      "bytes": 482358,
-      "sha256": "239c3a160420aa1b823b4f68a9a190ca077c530d437367a8e93041c1551682da"
+      "bytes": 483723,
+      "sha256": "e4cfa35976b16cf50f7e98dbfa6a157cc2969d7937cb3747f32905a50e723b05"
     },
     "cn/kuaisu_Gold.json": {
-      "bytes": 482334,
-      "sha256": "2514dd319db2c05766ca81236f065efece4588e05b8ff4f575bfa3541a127463"
+      "bytes": 483690,
+      "sha256": "4cdbd4716285885384342a7db0a6a2fba33d46e87738327fe95597aa9a5e4ba4"
     },
     "cn/kuaisu_Grandmaster.json": {
-      "bytes": 482141,
-      "sha256": "6edfc232b11863dac48b191fc222858df82eeff832664deb112d837923ae5ab8"
+      "bytes": 483499,
+      "sha256": "d0bcc6cc8ab300bc21fb9d9157cfdb4b553d75c5e046a479e6210a242cf16c1f"
     },
     "cn/kuaisu_Master.json": {
-      "bytes": 482562,
-      "sha256": "8fe5f8ca49d858703661512ee5349f2b4b92659f6444a7a11f501c104daa28e7"
+      "bytes": 483933,
+      "sha256": "4cc995cbe7638373ade6edc1a4b133bfe4efd20d4483c19d9613e1c796291534"
     },
     "cn/kuaisu_Platinum.json": {
-      "bytes": 482508,
-      "sha256": "4d22c7aa44c7e7ebe16f624a2bf566124afcea32870a295e1f7e54979427a7dc"
+      "bytes": 483870,
+      "sha256": "7f48a93328ce7e4535f178f82198a10d68a3ecdf8c9b8ede724d8bb7c663ccb8"
     },
     "cn/kuaisu_Silver.json": {
-      "bytes": 482401,
-      "sha256": "74d6ae740715964829e5b75173062cc309cd7e357b04201643192fe1727cccfa"
+      "bytes": 483762,
+      "sha256": "a127e5b2d77751ee4123ea777bd6fec61a574c6bd3a48c773e07be07303243c5"
     },
     "cn/tiers.json": {
-      "bytes": 40290,
-      "sha256": "7e5491c8c3535a9961d2ffa8fa41607a62db0dba801d673dc465dfc23fa97a91"
+      "bytes": 40297,
+      "sha256": "773e50ba999b88bd550b09a16e8188d143551ee3fcd855e527f45dd69eb430e8"
     },
     "global.json": {
       "bytes": 3274287,
@@ -130,7 +130,7 @@
     },
     "meta.json": {
       "bytes": 416,
-      "sha256": "9d99c20caf61d3399946cb19c9b37d50b2e1114f0b81ec63ecc906ff73ec7548"
+      "sha256": "f8a06f3a72783934c4784fc66607f72dbb60eae14021038bdb88af032413f43e"
     },
     "patches.json": {
       "bytes": 54592,
