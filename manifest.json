@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-04T20:01:08+08:00",
-  "data_hash": "e5a5e120843dd30ae382a88c03728da2f3bff584e11d0080d371b6be6fd4849e",
+  "generated_at": "2026-12-04T22:02:25+08:00",
+  "data_hash": "a7fe9d75ac68a7ab97166c187643a136b455dfd5ff56619a20d641965707d4e7",
   "files": {
     "abilities.json": {
       "bytes": 143122,
@@ -121,8 +121,8 @@
       "sha256": "c23f84ef12660782cc4c0b9132261112bb1301b2ee826130aa76ace2926f9bf1"
     },
     "global.json": {
-      "bytes": 3568445,
-      "sha256": "a20bbc42d2155c82b2336050cdf0cb466455449af2ff76532266d368d5c64dea"
+      "bytes": 3568453,
+      "sha256": "240cc60d729c1d618651beaa49d9423db5f973674e2bd3f8aa4893604ec3bce8"
     },
     "heroes.json": {
       "bytes": 23817,
@@ -130,7 +130,7 @@
     },
     "meta.json": {
       "bytes": 416,
-      "sha256": "db9b289ac039d2ca175bf518b1fdb268a46b63ceb083bad290bf7006d247146d"
+      "sha256": "2b889b25564a2de9074b40034cc51733b087c72623e36ae855feb0eb6909be29"
     },
     "patches.json": {
       "bytes": 54753,
