@@ -234,6 +234,19 @@
     "portrait_url": "https://img.51shazhu.com/autoupload/e9kp1/20261017/impe/256X256/global-hero-hazard.png"
   },
   {
+    "hero_id": "hudson",
+    "name_cn": null,
+    "name_en_cn": null,
+    "hero_type": null,
+    "avatar_url": null,
+    "is_active": 0,
+    "name_en": "Hudson",
+    "slug": "hudson",
+    "role": "DAMAGE",
+    "subrole": "specialist",
+    "portrait_url": "https://img.51shazhu.com/autoupload/e9kp1/20261209/tQ9t/256X256/global-hero-hudson.png"
+  },
+  {
     "hero_id": "illari",
     "name_cn": "伊拉锐",
     "name_en_cn": "Support",
