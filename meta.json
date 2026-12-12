@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-12T05:03:52+08:00",
+  "generated_at": "2026-12-13T00:11:50+08:00",
   "latest_cn_date": "2026-12-08",
-  "latest_global_date": "2026-12-12",
+  "latest_global_date": "2026-12-13",
   "patch_source_default": "translated",
   "current_season": 5,
   "site_stats": {
@@ -11,7 +11,7 @@
     "cn_first": "2025-11-07",
     "cn_season": 5,
     "cn_season_day": 61,
-    "global_days": 99,
+    "global_days": 100,
     "patches": 69,
     "heroes": 54
   }
