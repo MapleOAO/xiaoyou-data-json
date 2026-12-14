@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-14T01:59:00+08:00",
-  "latest_cn_date": "2026-12-08",
+  "generated_at": "2026-12-14T11:30:32+08:00",
+  "latest_cn_date": "2026-12-13",
   "latest_global_date": "2026-12-14",
   "patch_source_default": "translated",
-  "current_season": 5,
+  "current_season": 6,
   "site_stats": {
-    "cn_days": 393,
+    "cn_days": 394,
     "cn_first": "2025-11-07",
-    "cn_season": 5,
-    "cn_season_day": 61,
+    "cn_season": 6,
+    "cn_season_day": 1,
     "global_days": 101,
     "patches": 69,
-    "heroes": 54
+    "heroes": 55
   }
 }
