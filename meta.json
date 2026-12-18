@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-19T00:04:43+08:00",
+  "generated_at": "2026-12-19T04:01:22+08:00",
   "latest_cn_date": "2026-12-17",
   "latest_global_date": "2026-12-19",
   "patch_source_default": "translated",
@@ -12,7 +12,7 @@
     "cn_season": 6,
     "cn_season_day": 5,
     "global_days": 106,
-    "patches": 71,
+    "patches": 72,
     "heroes": 55
   }
 }
